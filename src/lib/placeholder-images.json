@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Futuristic sports stadium background",
+      "imageUrl": "https://images.unsplash.com/photo-1760539620105-a96c6faea0b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmdXR1cmlzdGljJTIwc3RhZGl1bXxlbnwwfHx8fDE3NzE2MDQ2ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic stadium"
+    },
+    {
+      "id": "cricket-action-1",
+      "description": "Cricket player batting",
+      "imageUrl": "https://images.unsplash.com/photo-1593341646782-e0b495cff86d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjcmlja2V0JTIwYmF0dGluZ3xlbnwwfHx8fDE3NzE2MDQ2ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cricket batting"
+    },
+    {
+      "id": "cricket-action-2",
+      "description": "Cricket player bowling",
+      "imageUrl": "https://images.unsplash.com/photo-1745180267058-b9db9652b442?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjcmlja2V0JTIwYm93bGluZ3xlbnwwfHx8fDE3NzE2MDQ2ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cricket bowling"
+    },
+    {
+      "id": "cricket-action-3",
+      "description": "Fitness training in cricket",
+      "imageUrl": "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXRuZXNzJTIwdHJhaW5pbmd8ZW58MHx8fHwxNzcxNTI3Njc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness training"
+    },
+    {
+      "id": "blog-1",
+      "description": "AI in sports",
+      "imageUrl": "https://images.unsplash.com/photo-1534723328310-e82dad3ee43f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZXxlbnwwfHx8fDE3NzE1NjE5MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artificial intelligence"
+    },
+    {
+      "id": "blog-2",
+      "description": "Cybersecurity in data",
+      "imageUrl": "https://images.unsplash.com/photo-1589128560340-b66ae74e4fc4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjeWJlcnNlY3VyaXR5JTIwc3BvcnRzfGVufDB8fHx8MTc3MTYwNDY4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cybersecurity sports"
+    }
+  ]
 }
